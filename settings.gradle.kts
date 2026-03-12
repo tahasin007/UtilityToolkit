@@ -24,3 +24,5 @@ dependencyResolutionManagement {
 
 rootProject.name = "UtilityToolkit"
 include(":app")
+include(":math-utils")
+include(":text-utils")
